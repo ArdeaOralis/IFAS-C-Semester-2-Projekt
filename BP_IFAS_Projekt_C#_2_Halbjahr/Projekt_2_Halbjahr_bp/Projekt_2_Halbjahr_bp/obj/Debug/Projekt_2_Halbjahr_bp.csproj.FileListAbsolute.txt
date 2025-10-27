@@ -1,0 +1,13 @@
+M:\KI1.24\IFAS Rolke\IFAS\IFAS_Projekt_C#_2_Halbjahr\Projekt_2_Halbjahr_bp\Projekt_2_Halbjahr_bp\bin\Debug\Projekt_2_Halbjahr_bp.exe.config
+M:\KI1.24\IFAS Rolke\IFAS\IFAS_Projekt_C#_2_Halbjahr\Projekt_2_Halbjahr_bp\Projekt_2_Halbjahr_bp\bin\Debug\Projekt_2_Halbjahr_bp.exe
+M:\KI1.24\IFAS Rolke\IFAS\IFAS_Projekt_C#_2_Halbjahr\Projekt_2_Halbjahr_bp\Projekt_2_Halbjahr_bp\bin\Debug\Projekt_2_Halbjahr_bp.pdb
+M:\KI1.24\IFAS Rolke\IFAS\IFAS_Projekt_C#_2_Halbjahr\Projekt_2_Halbjahr_bp\Projekt_2_Halbjahr_bp\obj\Debug\Projekt_2_Halbjahr_bp.csproj.AssemblyReference.cache
+M:\KI1.24\IFAS Rolke\IFAS\IFAS_Projekt_C#_2_Halbjahr\Projekt_2_Halbjahr_bp\Projekt_2_Halbjahr_bp\obj\Debug\Projekt_2_Halbjahr_bp.Properties.Resources.resources
+M:\KI1.24\IFAS Rolke\IFAS\IFAS_Projekt_C#_2_Halbjahr\Projekt_2_Halbjahr_bp\Projekt_2_Halbjahr_bp\obj\Debug\Projekt_2_Halbjahr_bp.csproj.GenerateResource.cache
+M:\KI1.24\IFAS Rolke\IFAS\IFAS_Projekt_C#_2_Halbjahr\Projekt_2_Halbjahr_bp\Projekt_2_Halbjahr_bp\obj\Debug\Projekt_2_Halbjahr_bp.csproj.CoreCompileInputs.cache
+M:\KI1.24\IFAS Rolke\IFAS\IFAS_Projekt_C#_2_Halbjahr\Projekt_2_Halbjahr_bp\Projekt_2_Halbjahr_bp\obj\Debug\Projekt_2_Halbjahr_bp.exe
+M:\KI1.24\IFAS Rolke\IFAS\IFAS_Projekt_C#_2_Halbjahr\Projekt_2_Halbjahr_bp\Projekt_2_Halbjahr_bp\obj\Debug\Projekt_2_Halbjahr_bp.pdb
+M:\KI1.24\IFAS Rolke\IFAS\IFAS_Projekt_C#_2_Halbjahr\Projekt_2_Halbjahr_bp\Projekt_2_Halbjahr_bp\obj\Debug\Projekt_2_Halbjahr_bp.Login.resources
+M:\KI1.24\IFAS Rolke\IFAS\IFAS_Projekt_C#_2_Halbjahr\Projekt_2_Halbjahr_bp\Projekt_2_Halbjahr_bp\obj\Debug\Projekt_2_Halbjahr_bp.Lohnabrechnung.resources
+M:\KI1.24\IFAS Rolke\IFAS\IFAS_Projekt_C#_2_Halbjahr\Projekt_2_Halbjahr_bp\Projekt_2_Halbjahr_bp\obj\Debug\Projekt_2_Halbjahr_bp.Zwischenmenü.resources
+M:\KI1.24\IFAS Rolke\IFAS\IFAS_Projekt_C#_2_Halbjahr\Projekt_2_Halbjahr_bp\Projekt_2_Halbjahr_bp\obj\Debug\Projekt_2_Halbjahr_bp.KGBenutzer.resources
